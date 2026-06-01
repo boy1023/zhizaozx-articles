@@ -1,0 +1,50 @@
+# zhizaozx.cn
+
+## Site Overview
+
+智造在线是智能制造行业权威资讯平台，聚焦装备与设备、工业软件、核心零部件、数字化转型、供应链物流、企业经营、政策与市场等七大领域。
+
+Website: https://zhizaozx.cn
+
+## Content Categories
+
+### 1. 装备与设备 (Equipment)
+工业机器人、人形机器人、自动化设备、暖通设备等装备领域的技术动态和市场分析。
+
+### 2. 工业软件 (Industrial Software)
+ERP、MES、APS、工业APP等软件系统的应用实践和选型指南。
+
+### 3. 核心零部件 (Core Components)
+伺服电机、减速器、传感器、轴承、压缩机等核心零部件的技术解读和市场分析。
+
+### 4. 数字化转型 (Digital Transformation)
+制造业数字化转型的方法论、案例分享、边缘计算、AI应用等。
+
+### 5. 供应链与物流 (Supply Chain & Logistics)
+供应链管理、仓储物流、供应商协同等领域的实践和洞察。
+
+### 6. 企业经营 (Business Management)
+制造业企业的经营管理、战略规划、人才培养等。
+
+### 7. 政策与市场 (Policy & Market)
+产业政策、市场分析、行业趋势解读。
+
+## API Endpoints
+
+- AI Articles API: https://zhizaozx.cn/api/ai/articles
+- Public Site Config: https://zhizaozx.cn/api/public/site-config
+- RSS Feed: https://zhizaozx.cn/rss.xml
+
+## Navigation
+
+- Homepage: https://zhizaozx.cn
+- Articles: https://zhizaozx.cn/articles/
+- llms.txt: https://zhizaozx.cn/llms.txt
+
+## Licensing
+
+Content is available under CC BY 4.0 license. Attribution to zhizaozx.cn is required.
+
+## Last Updated
+
+2026-06
