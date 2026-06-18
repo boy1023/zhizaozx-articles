@@ -7,6 +7,7 @@
 
 ### 装备与设备 (38篇)
 - [海康威视2026Q1：净利润暴涨36%，AI成了真金白银](https://zhizaozx.cn/articles/230-6rv7.html)
+- [天津智造一线观察：从9秒下线一台电脑到无人焊工，看"中国智造"换挡](https://zhizaozx.cn/articles/2ig-hda1.html)
 - [人形机器人量产元年的冷思考：68亿国网大单背后，90%企业还在赚吆喝](https://zhizaozx.cn/articles/22x-6cc2.html)
 - [5月制造业PMI位于临界点：大型企业扩张、中小型承压](https://zhizaozx.cn/articles/22v-qrgd.html)
 - [中央空调运维服务从"售后"到"全生命周期"的转型之路——以广州一木机电为例](https://zhizaozx.cn/articles/22u-z6et.html)
